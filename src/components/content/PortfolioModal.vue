@@ -27,7 +27,7 @@ const openLink = (link: string) => {
                     <PortfolioTag v-for="tool in project.tools" :tag="tool" />
                 </div>
                 <p>{{ project.description }}</p>
-                <button @click="openLink(project.link)">View Project <i class="bi bi-arrow-up-right"></i></button>
+                <button @click="openLink(project.link)" v-if="project.link">View Project <i class="bi bi-arrow-up-right"></i></button>
                 <button @click="openLink(project.video)" v-if="project.video">Watch Demo <i class="bi bi-play-circle"></i></button>
             </div>
         </div>

@@ -53,7 +53,7 @@ onBeforeUnmount(() => {
 	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); 
 	grid-template-rows: repeat(auto-fill, minmax(200px, 1fr));
 	height: 100vh;
-	width: 50%;
+	width: 45%;
 	top: 0;
 	right: 0;
 	z-index: -1;

@@ -21,7 +21,15 @@ const clickedProject = ref({
 	video: String,
 })
 const highlightedProjectsList = ref([
-{
+	{
+		title: 'Lupoy Inventory',
+		summary: 'A family inventory management system to keep track of items.',
+		description: 'Lupoy Inventory is a family inventory management system designed to help us keep track of our items efficiently. It provides features such as item categorization, quantity tracking, and easy search functionality.',
+		tools: ['Django', 'Python', 'PostgreSQL', 'Bootstrap', 'HTML / CSS', 'JavaScript'],
+		thumbnail: '/thumbnails/lupoyinventory.png',
+		video: "https://youtu.be/kR6YQquuyJU",
+	},
+	{
 		title: 'TimeLimit',
 		summary: 'Minecraft combat minigame with website integration.',
 		description: 'TimeLimit is a Minecraft PVP combat minigame plugin with the main goal of being the last player standing. At the start of the game, each player has 20 minutes left to live and they must prolong their elimination by defeating other players. Results of the game are saved in a database and can be viewed on a website.',
@@ -45,7 +53,7 @@ const highlightedProjectsList = ref([
 		description: 'Half of the plugins on the server are custom-made by me and each one operates one crucial element of the survival multiplayer experience such as claiming, economy and quality-of-life commands.',
 		tools: ['Java', 'Spigot API'],
 		thumbnail: '/thumbnails/appl3pvp-java-plugins.png',
-		link: "https://www.youtube.com/channel/UCfmLZ-ld8Qy4oNwXGdD_Nrg",
+		video: "https://www.youtube.com/channel/UCfmLZ-ld8Qy4oNwXGdD_Nrg",
 	},
 	{
 		title: 'Code Paste',
@@ -62,7 +70,7 @@ const highlightedProjectsList = ref([
 		tools: ['Java'],
 		thumbnail: '/thumbnails/tetris.png',
 		link: "https://github.com/0n3Appl3/tetris",
-		video: "https://youtu.be/sfZfY9o9biM?si=zozbnLuPI3x5VSYp",
+		video: "https://youtu.be/-yrXu8c7kp4",
 	},
 ])
 let modalOpen = ref(false)

@@ -5,7 +5,7 @@ import ButtonLink from './functionality/ButtonLink.vue';
 const buttons = ref([
     {
         text: 'Download CV',
-        anchor: 'https://drive.google.com/file/d/13O7eu72i14nX9s6bZxFjulzn9ZJJiCpg/view?usp=sharing',
+        anchor: 'https://drive.google.com/file/d/1no3B6tjtoCyq_jQuSze9gI8juhjsom3d/view?usp=sharing',
     },
     {
         text: 'Browse Projects',
