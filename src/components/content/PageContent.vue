@@ -17,7 +17,7 @@ h2 {
     line-height: 1.2;
 }
 .page__container {
-    max-width: 900px;
+    max-width: 700px;
     margin: 0 auto;
 }
 .page__heading {
@@ -31,7 +31,7 @@ h2 {
     display: inline-block;
     padding-top: 2rem;
     font-size: 2.5rem;
-    font-weight: bold;
+    font-weight: 700;
     background-image: linear-gradient(110deg, #12c2e9 0%, #c471ed 50%, #f64f59);
     background-clip: text;
     -webkit-background-clip: text;

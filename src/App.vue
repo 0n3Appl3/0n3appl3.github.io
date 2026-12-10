@@ -9,7 +9,10 @@ import PageContent from './components/content/PageContent.vue';
 import PortfolioPreview from './components/content/PortfolioPreview.vue';
 import PortfolioModal from './components/content/PortfolioModal.vue'
 import ButtonLink from './components/functionality/ButtonLink.vue';
+import WorkEntry from './components/content/WorkEntry.vue';
 import ImageStack from './components/content/ImageStack.vue';
+import SectionHeading from './components/content/SectionHeading.vue'
+import EducationEntry from './components/content/EducationEntry.vue'
 
 const clickedProject = ref({
 	title: String,
@@ -20,6 +23,38 @@ const clickedProject = ref({
 	link: String,
 	video: String,
 })
+const workList = ref([
+	{
+		company: 'Sandfield Associates',
+		role: 'Intermediate Software Developer',
+		period: 'Jul 2025 - Now',
+		location: 'Auckland, New Zealand',
+		description: 'Design, develop, and deliver software solutions that drive measurable business value for clients. Provide technical support, troubleshooting, and resolution of client requests and issues.',
+		logo: '/images/sandfield_associates_logo.png',
+	},
+	{
+		company: 'Houston Productivity Solutions',
+		role: 'Junior Software Developer',
+		period: 'Jul 2024 - Jun 2025',
+		location: 'Hamilton, New Zealand',
+		description: 'Developed specialised web application solutions for clients of varying sizes. Developed and maintained the company\'s flagship SaaS product, which is used by medical and urgent care clinics nationwide.',
+		logo: '/images/houston_logo.png',
+	},
+])
+const educationList = ref([
+	{
+		school: 'University of Waikato',
+		degree: 'Bachelor of Engineering with Honours',
+		period: 'Feb 2020 - Oct 2023',
+		note: 'Graduated with First Class Honours. Software Engineering as a specified programme.',
+	},
+	{
+		school: 'High School',
+		degree: 'NCEA Level 3 Qualification',
+		period: 'Jan 2015 - Nov 2019',
+		note: 'Graduated with Excellence Endorsement. NCEA Technology Scholarship recipient.',
+	},
+])
 const highlightedProjectsList = ref([
 	{
 		title: 'Lupoy Inventory',
@@ -29,6 +64,14 @@ const highlightedProjectsList = ref([
 		thumbnail: '/thumbnails/lupoyinventory.png',
 		video: "https://youtu.be/kR6YQquuyJU",
 	},
+		{
+		title: 'OneEngine',
+		summary: 'Custom-made Java plugin for the Noxite server.',
+		description: 'OneEngine is the custom, all-in-one core plugin that powers Noxite. Instead of stitching together a dozen separate plugins, everything from land claiming to moderation, homes, chat formatting and more lives in a single, purpose-built package. It is built for a near-vanilla survival SMP experience, and it is designed to be configured, not just installed.',
+		tools: ['Java', 'Paper API', 'Gradle'],
+		thumbnail: '/thumbnails/appl3pvp-java-plugins.png',
+		link: "https://noxite.co.nz/",
+	},
 	{
 		title: 'TimeLimit',
 		summary: 'Minecraft combat minigame with website integration.',
@@ -37,31 +80,6 @@ const highlightedProjectsList = ref([
 		thumbnail: '/thumbnails/timelimit.png',
 		link: "https://timelimit.noxite.co.nz/",
 		video: "https://youtu.be/izlkUMkWJxI",
-	},
-	{
-		title: 'Impulse',
-		summary: 'A fun email newsletter service full of random thoughts.',
-		description: 'Impulse is an email newsletter service for those who want to receive emails about what I am doing and thinking. It sends newletters to all subscribers on a schedule provided there is a new newsletter that has not yet been sent.',
-		tools: ['JavaScript', 'Python', 'Node.js', 'Vue.js', 'REST API', 'MySQL'],
-		thumbnail: '/thumbnails/impulse.png',
-		link: "https://impulse.noxite.co.nz/",
-		video: "https://youtu.be/7zrr6ldGy30?si=4IvYb9RUrFf_x8US",
-	},
-	{
-		title: 'Noxite Plugins',
-		summary: 'Custom-made Java plugins for the Noxite server.',
-		description: 'Half of the plugins on the server are custom-made by me and each one operates one crucial element of the survival multiplayer experience such as claiming, economy and quality-of-life commands.',
-		tools: ['Java', 'Spigot API'],
-		thumbnail: '/thumbnails/appl3pvp-java-plugins.png',
-		video: "https://www.youtube.com/channel/UCfmLZ-ld8Qy4oNwXGdD_Nrg",
-	},
-	{
-		title: 'Code Paste',
-		summary: 'Code viewer and editor web application for code sharing.',
-		description: 'Code Paste is a simple code viewer and editor web application for your quick code snippet sharing needs. They are high-quality images that can be used on reports or to simply share code with other programmers.',
-		tools: ['HTML / CSS', 'JavaScript', 'Node.js', 'Vue.js'],
-		thumbnail: '/thumbnails/codepaste.png',
-		link: "https://jeddlupoy.com/code-paste/",
 	},
 	{
 		title: 'Tetris',
@@ -95,35 +113,26 @@ function updateBackground(event: { clientX: any; clientY: any }) {
 		<GradientOrb />
 		<main>
 			<PageContent id="about">
-				<h3>About Me</h3>
+				<SectionHeading>About Me</SectionHeading>
 				<h4>Hi, my name is Jedd. I'm a Software Engineer based in New Zealand with a Bachelor of Engineering with Honours.</h4>
-				<p>I am passionate about software development, and thrive on collaborative teamwork to create meaningful solutions to everyday problems. Proficient in Java, Python, TypeScript and Vue.js, with experience building and testing REST APIs for backend web application systems. Strong willingness to learn new skills and embrace new technologies.</p>
-				<p>To take my mind off programming, I focus on filmmaking and video editing as an outlet to express my enjoyment of writing and storytelling. I manage a small team at a hobbyist production studio called Corrupted Films which specialises in producing machinimas, a film made using video game graphics.</p>
-				<!-- <div class="image-stack__container">
-					<ImageStack />
-				</div> -->
+				<p>A motivated and proactive Software Engineer passionate about building practical web applications that solve real-world problems and deliver value to businesses. Strong at working collaboratively, sharing ideas and contributing to solutions, while also taking ownership of development tasks, providing technical support and resolving client issues.</p>
+				<p>Experienced in working with C#, React, React Native and Microsoft SQL Server, with the ability to use these technologies to develop reliable applications and effective backend solutions.</p>
+				<p>Taking pride in producing quality work, with strong organisational, time management and written communication skills. Comfortable working in Agile Scrum environments, with an understanding of the importance of meeting deadlines, communicating effectively and delivering reliable results. Always keen to learn, develop technical skills and take on new challenges to continue growing as a developer.</p>
 			</PageContent>
-			<PageContent id="about">
-				<h3>Education</h3>
-				<div class="preview-grid__container">
-					<PageCard>
-						<h4>Bachelor of Engineering with Honours</h4>
-						<h5>University of Waikato</h5>
-						<h6>Feb 2020 - Oct 2023</h6>
-						<hr>
-						<p>Graduated with First Class Honours. Software Engineering as a specified programme.</p>
-					</PageCard>
-					<PageCard>
-						<h4>NCEA Level 3 Qualification</h4>
-						<h5>High School</h5>
-						<h6>Jan 2015 - Nov 2019</h6>
-						<hr>
-						<p>Graduated with Excellence Endorsement. NCEA Technology Scholarship recipient.</p>
-					</PageCard>
+			<PageContent id="work">
+				<SectionHeading>Work</SectionHeading>
+				<div class="work__container">
+					<WorkEntry v-for="work in workList" :work="work" />
+				</div>
+			</PageContent>
+			<PageContent id="education">
+				<SectionHeading>Education</SectionHeading>
+				<div class="education__container">
+					<EducationEntry v-for="education in educationList" :education="education" />
 				</div>
 			</PageContent>
 			<PageContent id="projects">
-				<h3>Projects</h3>
+				<SectionHeading>Projects</SectionHeading>
 				<div class="preview-grid__container">
 					<PortfolioPreview v-for="project in highlightedProjectsList"
 									:project="project"
@@ -132,7 +141,7 @@ function updateBackground(event: { clientX: any; clientY: any }) {
 				</div>
 			</PageContent>
 			<PageContent id="contact">
-				<h3>Contact</h3>
+				<SectionHeading>Contact</SectionHeading>
 				<h4>Have any questions or comments? Let's chat.</h4>
 				<p>I am always on the lookout for new interesting opportunities. Check out my GitHub to view more projects. More information about myself on LinkedIn.</p>
 				<ButtonLink text="Send Email" anchor="mailto:jedd.lupoy@gmail.com" icon="bi-envelope" open-blank-page />
@@ -169,6 +178,12 @@ span a i {
 }
 h5 i {
 	margin-right: 0.5rem;
+}
+.work__container {
+	padding-top: 3rem;
+}
+.education__container {
+	padding-top: 2rem;
 }
 .image-stack__container {
 	padding: 1rem;
